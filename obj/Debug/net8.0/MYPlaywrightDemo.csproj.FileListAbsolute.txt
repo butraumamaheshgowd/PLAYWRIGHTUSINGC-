@@ -1,0 +1,14 @@
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\bin\Debug\net8.0\MYPlaywrightDemo.exe
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\bin\Debug\net8.0\MYPlaywrightDemo.deps.json
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\bin\Debug\net8.0\MYPlaywrightDemo.runtimeconfig.json
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\bin\Debug\net8.0\MYPlaywrightDemo.dll
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\bin\Debug\net8.0\MYPlaywrightDemo.pdb
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.AssemblyInfoInputs.cache
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.AssemblyInfo.cs
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.csproj.CoreCompileInputs.cache
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.dll
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\refint\MYPlaywrightDemo.dll
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.pdb
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\MYPlaywrightDemo.genruntimeconfig.cache
+C:\Users\Mahesh\PlaywrightDotnet\MYPlaywrightDemo\obj\Debug\net8.0\ref\MYPlaywrightDemo.dll
